@@ -1,3 +1,10 @@
+# Meu Portfólio — Sobre Mim (antigo — Vite + React + TypeScript)
+
+Página "sobre mim" do portfólio de Luis Henrique Vieira de Oliveira, com troca de tema claro/escuro e seções de apresentação e habilidades. Versão antiga — o portfólio atual é o [Cyberfolio](https://cyberfolio-five.vercel.app/).
+
+---
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
